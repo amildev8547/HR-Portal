@@ -1,0 +1,5 @@
+{
+  "name": "Modern HR Portal",
+  "description": "A comprehensive HR portal for managing employee attendance, leave requests, and generating reports. Features role-based access for employees and HR administrators, providing a streamlined experience for all HR-related activities.",
+  "requestFramePermissions": []
+}
